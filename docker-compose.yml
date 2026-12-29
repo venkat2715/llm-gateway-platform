@@ -1,0 +1,13 @@
+services:
+  gateway:
+    build: .
+    ports:
+      - "8000:8000"
+    environment:
+      ALLOW_DEMO_KEYS: "true"
+      CACHE_TTL_SECONDS: "300"
+      RATE_LIMIT_CAPACITY: "60"
+      RATE_LIMIT_REFILL_PER_SECOND: "1.0"
+      # OPENAI_COMPATIBLE_BASE_URL: "https://api.openai.com/v1"
+      # OPENAI_COMPATIBLE_API_KEY: ""  # set via a local .env, never commit it
+    restart: unless-stopped
