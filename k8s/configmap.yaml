@@ -1,0 +1,15 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: llm-gateway-config
+  namespace: llm-gateway
+data:
+  APP_NAME: llm-gateway-platform
+  ALLOW_DEMO_KEYS: "false"
+  CACHE_TTL_SECONDS: "300"
+  RATE_LIMIT_CAPACITY: "60"
+  RATE_LIMIT_REFILL_PER_SECOND: "1.0"
+  PROVIDER_MAX_RETRIES: "2"
+  PROVIDER_TIMEOUT_SECONDS: "10"
+  OPENAI_COMPATIBLE_BASE_URL: ""
+  OPENAI_COMPATIBLE_MODEL: gpt-4o-mini
